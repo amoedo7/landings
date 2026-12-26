@@ -1,0 +1,30 @@
+{
+  "id": "resenamo",
+  "name": "ReseñAMO",
+  "parent": "DesarrollAMO",
+  "type": "service",
+  "category": "reputación digital",
+  "market": "hispanohablante",
+  "billing": "cotización por país y alcance",
+  "plans": [
+    {
+      "sku": "RESENAMO-INICIAL",
+      "name": "Inicial",
+      "interval": "once"
+    },
+    {
+      "sku": "RESENAMO-GESTION",
+      "name": "Gestión",
+      "interval": "monthly"
+    },
+    {
+      "sku": "RESENAMO-INTEGRAL",
+      "name": "Integral",
+      "interval": "monthly"
+    }
+  ],
+  "status": "review",
+  "contact": "https://www.instagram.com/desarrollamo/",
+  "route": "/resenas/",
+  "reviewPolicy": "https://support.google.com/business/answer/3474122?hl=es-419e"
+}
